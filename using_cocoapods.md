@@ -8,7 +8,6 @@ CocoaPodsを使ってAdpressoSDK_iOSを導入する
 + Podfileの記述
 
 ```
-source 'https://github.com/valuecommerce/vcSpec.git'
 target '{YOUR_PROJECT_TARGET}' do
   pod "AdpressoSDK-ios"
 end
